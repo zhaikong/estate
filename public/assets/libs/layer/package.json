@@ -2,17 +2,17 @@
   "name": "layer",
   "version": "3.0.3",
   "mobile": "2.0.0",
-  "description": "Web弹层组件",
+  "description": "Web\u5f39\u5c42\u7ec4\u4ef6",
   "main": "src/layer.js",
   "license": "MIT",
   "scripts": {
-    "run": "gulp"
+    "run": "node init && gulp"
   },
   "repository": {
     "type": "https",
     "url": "https://github.com/sentsin/layer.git"
   },
-  "author": "贤心",
+  "author": "\u8d24\u5fc3",
   "homepage": "http://layer.layui.com/",
   "devDependencies": {
     "gulp": "^3.9.0",
@@ -21,5 +21,5 @@
     "gulp-rename": "^1.2.2",
     "gulp-header": "^1.8.8",
     "del": "^2.2.2"
-  }   
+  }
 }

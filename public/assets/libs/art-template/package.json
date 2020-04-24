@@ -23,7 +23,7 @@
     "grunt-contrib-uglify": "*"
   },
   "scripts": {
-    "build": "grunt"
+    "build": "node init && grunt"
   },
   "license": "BSD"
 }

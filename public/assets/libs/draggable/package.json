@@ -12,7 +12,7 @@
     }
   ],
   "scripts": {
-    "build": "grunt"
+    "build": "node init && grunt"
   },
   "devDependencies": {
     "grunt": "~0.4.1",
@@ -22,8 +22,7 @@
   },
   "license": "MIT",
   "readmeFilename": "README.md",
-  "dependencies": {
-  },
+  "dependencies": {},
   "repository": {
     "type": "git",
     "url": "https://github.com/bcherny/draggable.git"
